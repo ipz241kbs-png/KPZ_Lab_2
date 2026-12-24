@@ -1,0 +1,1 @@
+public enum SubscriptionType { DOMESTIC, EDUCATIONAL, PREMIUM }
